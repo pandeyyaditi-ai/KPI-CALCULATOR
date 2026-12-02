@@ -1,0 +1,33 @@
+# AGENT and IDE metadata
+.agent/
+.pydeps/
+agent.md
+
+# Markdown Documentation
+*.md
+
+# Node / Frontend
+node_modules/
+dist/
+.dist/
+.vite/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+.env
+.venv
+env/
+venv/
+
+# Raw Data & Large Uploads
+data/
+backend/data/
+*.zip
+*.xlsx
+*.xls
+*.csv

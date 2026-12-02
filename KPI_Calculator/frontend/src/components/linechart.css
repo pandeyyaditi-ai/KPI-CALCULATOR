@@ -1,0 +1,166 @@
+.line-chart-section {
+  margin-top: 38px;
+  padding: 22px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+  box-shadow: 0 8px 22px var(--shadow);
+}
+
+.line-chart-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 18px;
+  flex-wrap: wrap;
+}
+
+.line-chart-heading h3 {
+  margin: 0;
+  color: var(--ink);
+  font-size: 18px;
+}
+
+.line-chart-label { text-transform: none; }
+
+.line-chart-filters {
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.chart-filter-select {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 650;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.chart-filter-select select {
+  min-width: 110px;
+  max-width: 160px;
+  padding: 6px 26px 6px 8px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  color: var(--ink);
+  background: var(--surface);
+  font: inherit;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.chart-filter-select select:hover:not(:disabled) {
+  border-color: var(--accent);
+}
+
+.chart-filter-select select:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 20%, transparent);
+}
+
+.chart-filter-select.is-filtered select {
+  border-color: var(--accent);
+  background-color: color-mix(in srgb, var(--accent) 8%, var(--surface));
+  color: var(--accent-strong);
+  font-weight: 650;
+}
+
+.chart-filter-select select:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.line-chart-wrap {
+  width: 100%;
+  min-height: 340px;
+}
+
+.line-chart-tooltip {
+  min-width: 120px;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: #000;
+  color: #fff;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.28);
+}
+
+.line-chart-tooltip p {
+  margin: 3px 0;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.line-chart-tooltip__label {
+  margin-bottom: 7px !important;
+  color: #fff !important;
+  font-weight: 800 !important;
+}
+
+.line-chart-toggle {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.line-toggle {
+  min-width: 54px;
+  padding: 7px 14px;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: var(--surface);
+  color: var(--muted);
+  cursor: pointer;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.line-toggle--yes.is-active {
+  border-color: #269653;
+  color: #269653;
+  background: color-mix(in srgb, #269653 12%, transparent);
+}
+
+.line-toggle--no.is-active {
+  border-color: #c94b4b;
+  color: #c94b4b;
+  background: color-mix(in srgb, #c94b4b 12%, transparent);
+}
+
+.line-toggle--both.is-active {
+  border-color: var(--accent);
+  color: var(--accent-strong);
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+}
+
+@media (max-width: 600px) {
+  .line-chart-section {
+    padding: 16px;
+  }
+
+  .line-chart-heading,
+  .line-chart-filters {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .line-chart-filters {
+    width: 100%;
+    gap: 10px;
+  }
+}
